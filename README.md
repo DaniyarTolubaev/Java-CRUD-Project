@@ -32,3 +32,7 @@ The application is used to manage student information, such as names and email a
 
 Daniyar Tolubaev 73588
 
+## Contributions
+
+- Original author: Daniyar Tolubaev 73588
+- Contributor: Parusov73495
